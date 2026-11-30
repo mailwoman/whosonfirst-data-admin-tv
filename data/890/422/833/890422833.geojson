@@ -16,119 +16,156 @@
     "lbl:bbox":"177.31393,-6.12819,177.35393,-6.08819",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=ast privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:ast_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=aze privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:aze_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=cat privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:cat_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=ces privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:ces_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=deu privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:deu_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=eng privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:eng_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=epo privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:epo_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=fao privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:fao_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=fin privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:fin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=fra privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:fra_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=glg privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:glg_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=hun privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:hun_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=ind privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:ind_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=ita privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:ita_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=lit privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:lit_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=msa privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:msa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=nld privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:nld_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=nob privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:nob_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=pol privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:pol_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=por privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:por_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=ron privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:ron_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=slk privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:slk_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=spa privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:spa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=swe privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:swe_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=tur privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao language=zea privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:zea_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=Niutao Island language=ceb privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:ceb_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\u30cb\u30a6\u30bf\u30aa\u5cf6 language=jpn privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:jpn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\ub2c8\uc6b0\ud0c0\uc624\uc12c language=kor privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:kor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\u041d\u0438\u0443\u0442\u0430\u043e language=mkd privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:mkd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\u041d\u0438\u0443\u0442\u0430\u043e language=rus privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:rus_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\u7d10\u9676\u5cf6 language=zho privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:zho_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\u0412\u043e\u0441\u0442\u0440\u0430\u045e \u041d\u0456\u045e\u0442\u0430\u043e language=bel privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:bel_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\u0646\u06cc\u0648\u062a\u0627\u0626\u0648 language=fas privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:fas_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=890422833 name=\u10dc\u10d8\u10e3\u10e2\u10d0\u10dd language=kat privateuse=preferred: \"The record carries wd:id Q475219, which is Niutao the island, so the island's names were attached to the village of Kulia.\"",
+            "property":"name:kat_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
-    "name:ast_x_preferred":[
-        "Niutao"
-    ],
-    "name:aze_x_preferred":[
-        "Niutao"
-    ],
-    "name:bel_x_preferred":[
-        "\u0412\u043e\u0441\u0442\u0440\u0430\u045e \u041d\u0456\u045e\u0442\u0430\u043e"
-    ],
-    "name:cat_x_preferred":[
-        "Niutao"
-    ],
-    "name:ceb_x_preferred":[
-        "Niutao Island"
-    ],
-    "name:ces_x_preferred":[
-        "Niutao"
-    ],
-    "name:deu_x_preferred":[
-        "Niutao"
-    ],
-    "name:eng_x_preferred":[
-        "Niutao"
-    ],
-    "name:epo_x_preferred":[
-        "Niutao"
-    ],
-    "name:fao_x_preferred":[
-        "Niutao"
-    ],
-    "name:fas_x_preferred":[
-        "\u0646\u06cc\u0648\u062a\u0627\u0626\u0648"
-    ],
-    "name:fin_x_preferred":[
-        "Niutao"
-    ],
-    "name:fra_x_preferred":[
-        "Niutao"
-    ],
-    "name:glg_x_preferred":[
-        "Niutao"
-    ],
-    "name:hun_x_preferred":[
-        "Niutao"
-    ],
-    "name:ind_x_preferred":[
-        "Niutao"
-    ],
-    "name:ita_x_preferred":[
-        "Niutao"
-    ],
-    "name:jpn_x_preferred":[
-        "\u30cb\u30a6\u30bf\u30aa\u5cf6"
-    ],
-    "name:kat_x_preferred":[
-        "\u10dc\u10d8\u10e3\u10e2\u10d0\u10dd"
-    ],
-    "name:kor_x_preferred":[
-        "\ub2c8\uc6b0\ud0c0\uc624\uc12c"
-    ],
-    "name:lit_x_preferred":[
-        "Niutao"
-    ],
-    "name:mkd_x_preferred":[
-        "\u041d\u0438\u0443\u0442\u0430\u043e"
-    ],
-    "name:msa_x_preferred":[
-        "Niutao"
-    ],
-    "name:nld_x_preferred":[
-        "Niutao"
-    ],
-    "name:nob_x_preferred":[
-        "Niutao"
-    ],
-    "name:pol_x_preferred":[
-        "Niutao"
-    ],
-    "name:por_x_preferred":[
-        "Niutao"
-    ],
-    "name:ron_x_preferred":[
-        "Niutao"
-    ],
-    "name:rus_x_preferred":[
-        "\u041d\u0438\u0443\u0442\u0430\u043e"
-    ],
-    "name:slk_x_preferred":[
-        "Niutao"
-    ],
-    "name:spa_x_preferred":[
-        "Niutao"
-    ],
-    "name:swe_x_preferred":[
-        "Niutao"
-    ],
-    "name:tur_x_preferred":[
-        "Niutao"
-    ],
     "name:ukr_x_preferred":[
         "\u041d\u0456\u0443\u0442\u0430\u043e"
     ],
     "name:urd_x_preferred":[
         "\u0646\u06cc\u0648\u062a\u0627\u0648"
-    ],
-    "name:zea_x_preferred":[
-        "Niutao"
-    ],
-    "name:zho_x_preferred":[
-        "\u7d10\u9676\u5cf6"
     ],
     "qs:name":"Kulia Village",
     "qs:photos_9r":0,
@@ -160,7 +197,7 @@
         }
     ],
     "wof:id":890422833,
-    "wof:lastmodified":1690875664,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulia Village",
     "wof:parent_id":421193675,
     "wof:placetype":"locality",
